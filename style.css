@@ -7,13 +7,13 @@
 /* Lincoln Proxima Nova Regular */
 @font-face {
   font-family: 'Lincoln Proxima Nova Regular';
-  src: url(assets/Lincoln-ProximaNova-Reg.otf);
+  src: url(./assets/Lincoln-ProximaNova-Reg.otf);
 }
 
 /* Lincoln Proxima Nova SBold */
 @font-face {
    font-family: 'Lincoln Proxima Nova SemiBold';
-   src: url(assets/Lincoln-ProximaNova-Sbold.otf);
+   src: url(./assets/Lincoln-ProximaNova-Sbold.otf);
 }
 
 /* Lincoln Miller Bold Black  */
