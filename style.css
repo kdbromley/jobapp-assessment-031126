@@ -105,8 +105,7 @@ a:hover {color: #324047;}
     } 
 }
 
-
-@media (min-width: 992px){      
+@media (min-width: 768px){      
       #card-bg{        
           content:url("./assets/desktop-bg.png");  
       } 
@@ -229,7 +228,7 @@ div.main-content {
 }
 
 div.main-content p, div.main-content li {
-    font-size: 0.65rem;
+    font-size: 0.75rem;
     line-height: 1rem;
 }
 
