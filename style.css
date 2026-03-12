@@ -1,0 +1,228 @@
+
+/* Custom Styles 
+========================================================================== */
+
+
+/*** Fonts ***/
+/* Lincoln Proxima Nova Regular */
+@font-face {
+  font-family: 'Lincoln Proxima Nova Regular';
+  src: url(assets/Lincoln-ProximaNova-Reg.otf);
+}
+
+/* Lincoln Proxima Nova SBold */
+@font-face {
+   font-family: 'Lincoln Proxima Nova SemiBold';
+   src: url(assets/Lincoln-ProximaNova-Sbold.otf);
+}
+
+/* Lincoln Miller Bold Black  */
+@font-face {
+   font-family: 'Lincoln Miller Black';
+   src: url(./assets/LincolnMillerB-Black.otf);
+}
+
+
+/*-- Assign Fonts --*/
+h1 {
+    font-family: 'Lincoln Proxima Nova SemiBold';
+}
+
+h2, p, li {
+    font-family: 'Inter', sans-serif;
+}
+
+div.card-overlay p, button {
+    font-family: 'Lincoln Proxima Nova Semibold';
+}
+
+div.card-overlay p.model {
+    font-family: 'Lincoln Miller Black';
+}
+
+
+/**** General Styles *****/
+/* --  Elements -- */
+header {
+    background-color: #EFEFEF;
+    text-align: center;
+    padding: 1rem 2rem;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    font-weight: 400;
+    letter-spacing: 1px;
+    font-size: 1.2rem;
+}
+
+
+p, li {
+    font-weight: 300;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin: auto;
+}
+
+a {color: inherit; }
+a:hover {color: #324047;}
+
+/* -- Utility Classes -- */
+.bottom-25 {
+    margin-bottom: .25rem;
+}
+
+.bottom-1 {
+    margin-bottom: 1rem;
+}
+
+.top-1 {
+    margin-top: 1rem;
+}
+
+.right-border {
+    border-right: #EFEFEF 1px solid;
+    padding-right: 1rem;
+}
+
+.bottom-0 {
+    margin-bottom: 0;
+}
+
+.margin-0 {
+    margin: 0;
+}
+
+
+
+/**** Card ****/
+/* --- Card Image --- */
+
+/* use media queries to change the card image based on screen size */
+@media screen and (max-width: 767px){   
+    #card-bg{      
+        content:url("./assets/mobile-bg.png");
+    } 
+}
+
+
+@media (min-width: 992px){      
+      #card-bg{        
+          content:url("./assets/desktop-bg.png");  
+      } 
+}
+
+
+/* --- Card Styles --- */
+.card {
+    position: relative;
+    display: flex;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+}
+
+.card-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-overlay {
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    right: 52%;
+    align-items: center;
+    z-index: 10;
+}
+
+
+/* --- Card Text Overlay Grid ---*/
+.card-text_model {
+  grid-area: mdl;
+}
+.card-text_terms {
+  grid-area: trm;
+}
+.card-text_cta {
+  grid-area: cta;
+}
+
+.card-overlay {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-auto-rows: minmax(100px, auto);
+  grid-template-areas:
+    "mdl mdl mdl mdl . . . ."
+    "trm trm trm trm trm . . ."
+    "cta cta cta cta cta cta cta cta"
+}
+
+/* --- Card Text Overlay Styles --- */
+
+div.card-overlay p, button {
+    font-weight: 600;
+    letter-spacing: 1%;
+    vertical-align: middle;
+    color:#EFEFEF;
+}
+
+div.card-overlay p {
+    text-align: left;
+}
+
+div.card-overlay p.model {
+    font-weight: 800;
+    font-size: 2.5rem;
+    letter-spacing: 3%;
+}
+
+.leasing-terms {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.leasing-terms p {
+  margin: 0;
+  font-size: 1.5rem;
+
+}
+
+.sub {
+    display: block;
+    font-size: 50%;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.card-text_cta {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.card-text_cta button {
+    background-color: transparent;
+    border: #EFEFEF 1px solid;
+    width: 48%;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 10%;
+    padding: 0.75rem 0rem;
+    font-weight: 600;
+}
+
+/**** Main Content Styles ****/
+div.main-content {
+    padding: 3% 10% 5% 5%;
+}
+
+div.main-content p, div.main-content li {
+    font-size: 0.85rem;
+}
+
+
+/**** Responsive Styles ****/
+
