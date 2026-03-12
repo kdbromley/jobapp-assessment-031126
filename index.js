@@ -1,0 +1,1 @@
+// Functions for "offer details" modal interaction
